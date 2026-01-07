@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">BacaNow</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="daftar_buku">Daftar Buku</string>
+    <string name="tambah_buku">Tambah Buku</string>
+    <string name="detail_buku">Detail Buku</string>
+    <string name="total_buku">Total Buku</string>
+</resources>
