@@ -9,28 +9,27 @@ import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 
-class SignInActivity : AppCompatActivity() {
+class RegisterActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
-        setContentView(R.layout.activity_sign_in)
+        setContentView(R.layout.activity_register)
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main)) { v, insets ->
             val systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
             insets
         }
 
-        // Navigate to DashboardActivity when "Login" button is clicked
-        val btnLogin = findViewById<Button>(R.id.btn_login)
-        btnLogin.setOnClickListener {
-            val intent = Intent(this, DashboardActivity::class.java)
+        // Navigate to LoginActivity when "Sign In" button is clicked
+        val btnSignIn = findViewById<Button>(R.id.btn_signin)
+        btnSignIn.setOnClickListener {
+            val intent = Intent(this, LoginActivity::class.java)
             startActivity(intent)
-            finish() // Optional: Finish SignInActivity so user can't go back to login
         }
 
-        // Navigate back to LoginActivity (Create Account) when "Sign Up" text is clicked
-        val tvSignUp = findViewById<TextView>(R.id.tv_signup)
-        tvSignUp.setOnClickListener {
+        // Navigate to LoginActivity when "Login" text is clicked
+        val tvLogin = findViewById<TextView>(R.id.tv_login)
+        tvLogin.setOnClickListener {
             val intent = Intent(this, LoginActivity::class.java)
             startActivity(intent)
         }

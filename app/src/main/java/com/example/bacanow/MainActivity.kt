@@ -20,9 +20,9 @@ class MainActivity : AppCompatActivity() {
             insets
         }
 
-        // Delay for 3 seconds (3000 milliseconds) then navigate to LoginActivity
+        // Delay for 3 seconds (3000 milliseconds) then navigate to RegisterActivity (Create Account)
         Handler(Looper.getMainLooper()).postDelayed({
-            val intent = Intent(this, LoginActivity::class.java)
+            val intent = Intent(this, RegisterActivity::class.java)
             startActivity(intent)
             finish()
         }, 3000)

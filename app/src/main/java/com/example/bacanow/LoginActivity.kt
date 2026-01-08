@@ -20,17 +20,18 @@ class LoginActivity : AppCompatActivity() {
             insets
         }
 
-        // Navigate to SignInActivity when "Sign In" button is clicked
-        val btnSignIn = findViewById<Button>(R.id.btn_signin)
-        btnSignIn.setOnClickListener {
-            val intent = Intent(this, SignInActivity::class.java)
+        // Navigate to DashboardActivity when "Login" button is clicked
+        val btnLogin = findViewById<Button>(R.id.btn_login)
+        btnLogin.setOnClickListener {
+            val intent = Intent(this, DashboardActivity::class.java)
             startActivity(intent)
+            finish() // Optional: Finish LoginActivity so user can't go back to login
         }
 
-        // Navigate to SignInActivity when "Login" text is clicked
-        val tvLogin = findViewById<TextView>(R.id.tv_login)
-        tvLogin.setOnClickListener {
-            val intent = Intent(this, SignInActivity::class.java)
+        // Navigate back to RegisterActivity (Create Account) when "Sign Up" text is clicked
+        val tvSignUp = findViewById<TextView>(R.id.tv_signup)
+        tvSignUp.setOnClickListener {
+            val intent = Intent(this, RegisterActivity::class.java)
             startActivity(intent)
         }
     }
