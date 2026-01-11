@@ -1,30 +1,48 @@
 package com.example.bacanow
 
-import android.content.Intent
 import android.os.Bundle
-import android.os.Handler
-import android.os.Looper
-import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
-import androidx.core.view.ViewCompat
-import androidx.core.view.WindowInsetsCompat
+import androidx.fragment.app.Fragment
+import com.google.android.material.bottomnavigation.BottomNavigationView
 
 class MainActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        enableEdgeToEdge()
         setContentView(R.layout.activity_main)
-        ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main)) { v, insets ->
-            val systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
-            v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
-            insets
+
+        val bottomNavigationView = findViewById<BottomNavigationView>(R.id.bottom_navigation)
+
+        bottomNavigationView.setOnItemSelectedListener { item ->
+            var selectedFragment: Fragment? = null
+            when (item.itemId) {
+                R.id.navigation_home -> {
+                    selectedFragment = DashboardFragment()
+                }
+                R.id.navigation_books -> {
+                    selectedFragment = BookListFragment()
+                }
+                R.id.navigation_add -> {
+                    selectedFragment = AddBookFragment.newInstance()
+                }
+                R.id.navigation_profile -> {
+                    selectedFragment = ProfileFragment()
+                }
+            }
+
+            if (selectedFragment != null) {
+                supportFragmentManager.beginTransaction()
+                    .replace(R.id.fragment_container, selectedFragment)
+                    .addToBackStack(null) // --- PERBAIKAN DI SINI ---
+                    .commit()
+            }
+            true
         }
 
-        // Delay for 3 seconds (3000 milliseconds) then navigate to RegisterActivity (Create Account)
-        Handler(Looper.getMainLooper()).postDelayed({
-            val intent = Intent(this, RegisterActivity::class.java)
-            startActivity(intent)
-            finish()
-        }, 3000)
+        if (savedInstanceState == null) {
+            // Load home fragment without adding to back stack
+            supportFragmentManager.beginTransaction()
+                .replace(R.id.fragment_container, DashboardFragment())
+                .commit()
+        }
     }
 }

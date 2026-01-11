@@ -1,9 +1,9 @@
-<resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
-    <style name="Base.Theme.BacaNow" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Mengganti tema dasar menjadi DayNight -->
+    <style name="Theme.BacaNow" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your theme here. -->
+        <item name="colorPrimary">@color/blue_logo</item>
+        <item name="colorOnPrimary">@color/white</item>
     </style>
-
-    <style name="Theme.BacaNow" parent="Base.Theme.BacaNow" />
 </resources>

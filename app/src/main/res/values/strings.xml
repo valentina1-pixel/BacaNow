@@ -1,8 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">BacaNow</string>
-    <string name="dashboard">Dashboard</string>
-    <string name="daftar_buku">Daftar Buku</string>
-    <string name="tambah_buku">Tambah Buku</string>
-    <string name="detail_buku">Detail Buku</string>
-    <string name="total_buku">Total Buku</string>
+    
+    <!-- Dashboard -->
+    <string name="dashboard_title">Bookstop</string>
+    <string name="search_hint">Search...</string>
+    <string name="category_explore">Explore</string>
+    <string name="category_recent">Recent Book</string>
+    <string name="category_new">New</string>
+    <string name="featured_book_button">Book</string>
+    <string name="popular_now">Popular Now</string>
+    <string name="see_all">See All</string>
+    <string name="add_first_book">Tambahkan buku pertama Anda!</string>
+    
+    <!-- Book List -->
+    <string name="recent_books_title">Recent Books</string>
+    <string name="empty_book_list">Belum ada buku di perpustakaan.</string>
+
+    <!-- Add/Edit Book -->
+    <string name="add_book_title">Add Book</string>
+    <string name="edit_book_title">Edit Book</string>
+    <string name="add_cover">Add Cover</string>
+    <string name="change_cover">Ganti Cover</string>
+    <string name="book_title_label">Judul Buku</string>
+    <string name="author_label">Penulis Buku</string>
+    <string name="description_label">Deskripsi</string>
+    <string name="cancel_button">Batal</string>
+    <string name="save_button">Simpan</string>
+    <string name="update_button">Update</string>
+    <string name="fill_fields_message">Judul dan Penulis tidak boleh kosong</string>
+    <string name="book_saved_message">Buku berhasil disimpan!</string>
+    <string name="book_updated_message">Buku berhasil diperbarui!</string>
+
+    <!-- Detail Book -->
+    <string name="edit_button">Edit</string>
+    <string name="delete_button">Hapus</string>
+    <string name="book_deleted_message">Buku berhasil dihapus</string>
+    <string name="delete_confirmation_title">Konfirmasi Hapus</string>
+    <string name="delete_confirmation_message">Apakah Anda yakin ingin menghapus buku ini?</string>
+
+    <!-- Profile/Login -->
+    <string name="my_profile">My Profile</string>
+    <string name="edit_profile_title">Edit Profile</string>
+    <string name="logout_button">Logout</string>
+    <string name="create_account">Create Account</string>
+    <string name="name_label">Name :</string>
+    <string name="email_label">Email :</string>
+    <string name="password_label">Password :</string>
+    <string name="sign_in_button">Sign In</string>
+    <string name="or_signup_with">Or Sign Up With</string>
+    <string name="already_have_account">Already Have An Account? </string>
+    <string name="login_button">Login</string>
+    <string name="dont_have_account">Don\'t Have Any Account? </string>
+    <string name="signup_text">Sign Up</string>
+    <string name="forgot_password">Forgot Password ?</string>
+
 </resources>

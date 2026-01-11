@@ -1,72 +1,64 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:layout_marginBottom="24dp"
-    android:orientation="horizontal">
+    android:layout_marginBottom="16dp"
+    app:cardElevation="4dp">
 
-    <!-- Cover Buku -->
-    <androidx.cardview.widget.CardView
-        android:layout_width="100dp"
-        android:layout_height="140dp"
-        app:cardCornerRadius="12dp"
-        app:cardElevation="2dp">
-
-        <ImageView
-            android:id="@+id/iv_item_cover"
-            android:layout_width="match_parent"
-            android:layout_height="match_parent"
-            android:scaleType="centerCrop"
-            android:src="@drawable/img_book_1" />
-    </androidx.cardview.widget.CardView>
-
-    <!-- Info Buku -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginStart="16dp"
-        android:layout_gravity="center_vertical"
-        android:orientation="vertical">
+        android:orientation="horizontal"
+        android:padding="16dp">
 
-        <TextView
-            android:id="@+id/tv_item_title"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Judul Buku"
-            android:textColor="@color/black"
-            android:textSize="16sp"
-            android:textStyle="bold" />
-
-        <TextView
-            android:id="@+id/tv_item_author"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Penulis"
-            android:textColor="@color/gray"
-            android:textSize="12sp" />
-
-        <!-- Rating Bintang (Statis dulu untuk contoh) -->
-        <LinearLayout
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="4dp"
-            android:orientation="horizontal">
-
-            <ImageView android:layout_width="16dp" android:layout_height="16dp" android:src="@drawable/ic_star" />
-            <ImageView android:layout_width="16dp" android:layout_height="16dp" android:src="@drawable/ic_star" />
-            <ImageView android:layout_width="16dp" android:layout_height="16dp" android:src="@drawable/ic_star" />
-            <ImageView android:layout_width="16dp" android:layout_height="16dp" android:src="@drawable/ic_star" />
-            <ImageView android:layout_width="16dp" android:layout_height="16dp" android:src="@drawable/ic_star_half" />
-        </LinearLayout>
-        
-        <!-- Progress Bar (Statis) -->
-        <ProgressBar
-            style="?android:attr/progressBarStyleHorizontal"
+        <!-- Cover Buku -->
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/iv_item_cover"
             android:layout_width="100dp"
+            android:layout_height="140dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/img_book_1"
+            app:shapeAppearanceOverlay="@style/ShapeAppearance.Material3.Corner.Small" />
+
+        <!-- Info Buku -->
+        <LinearLayout
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:progress="50"
-            android:progressTint="@color/blue_logo"
-            android:layout_marginTop="4dp"/>
+            android:layout_marginStart="16dp"
+            android:layout_gravity="center_vertical"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tv_item_title"
+                style="@style/TextAppearance.Material3.TitleMedium"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/book_title_label"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tv_item_author"
+                style="@style/TextAppearance.Material3.BodyMedium"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/author_label"
+                android:textColor="@color/gray" />
+
+            <!-- Rating Bintang -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:orientation="horizontal">
+
+                <ImageView android:layout_width="16dp" android:layout_height="16dp" android:src="@drawable/ic_star" />
+                <ImageView android:layout_width="16dp" android:layout_height="16dp" android:src="@drawable/ic_star" />
+                <ImageView android:layout_width="16dp" android:layout_height="16dp" android:src="@drawable/ic_star" />
+                <ImageView android:layout_width="16dp" android:layout_height="16dp" android:src="@drawable/ic_star" />
+                <ImageView android:layout_width="16dp" android:layout_height="16dp" android:src="@drawable/ic_star_half" />
+            </LinearLayout>
+            
+        </LinearLayout>
     </LinearLayout>
-</LinearLayout>
+</com.google.android.material.card.MaterialCardView>

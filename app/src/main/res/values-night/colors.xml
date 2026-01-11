@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Warna dasar untuk Dark Mode -->
+    <color name="background">#121212</color>
+    <color name="white">#1E1E1E</color> 
+    <color name="black">#FFFFFF</color>
+    
+    <!-- Warna Aksen -->
+    <color name="blue_logo">#448AFF</color> <!-- Biru yang lebih terang -->
+    <color name="gray">#BDBDBD</color> <!-- Abu-abu yang lebih terang -->
+</resources>
