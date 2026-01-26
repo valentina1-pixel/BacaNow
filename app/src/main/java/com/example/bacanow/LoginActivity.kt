@@ -47,9 +47,11 @@ class LoginActivity : AppCompatActivity() {
                             putInt("LOGGED_IN_USER_ID", user.id)
                             apply()
                         }
-                        Toast.makeText(this@LoginActivity, "Login berhasil!", Toast.LENGTH_SHORT).show()
+                        
                         val intent = Intent(this@LoginActivity, MainActivity::class.java)
                         intent.flags = Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK
+                        // --- PERBAIKAN DI SINI: MENAMBAHKAN putExtra ---
+                        intent.putExtra("USER_EMAIL", user.email)
                         startActivity(intent)
                         finish()
                     } else {

@@ -4,24 +4,20 @@
     
     <!-- Dashboard -->
     <string name="dashboard_title">Bookstop</string>
-    <string name="search_hint">Search...</string>
     <string name="category_explore">Explore</string>
     <string name="category_recent">Recent Book</string>
     <string name="category_new">New</string>
-    <string name="featured_book_button">Book</string>
     <string name="popular_now">Popular Now</string>
     <string name="see_all">See All</string>
     <string name="add_first_book">Tambahkan buku pertama Anda!</string>
     
     <!-- Book List -->
     <string name="recent_books_title">Recent Books</string>
-    <string name="empty_book_list">Belum ada buku di perpustakaan.</string>
 
     <!-- Add/Edit Book -->
     <string name="add_book_title">Add Book</string>
     <string name="edit_book_title">Edit Book</string>
     <string name="add_cover">Add Cover</string>
-    <string name="change_cover">Ganti Cover</string>
     <string name="book_title_label">Judul Buku</string>
     <string name="author_label">Penulis Buku</string>
     <string name="description_label">Deskripsi</string>
@@ -40,8 +36,6 @@
     <string name="delete_confirmation_message">Apakah Anda yakin ingin menghapus buku ini?</string>
 
     <!-- Profile/Login -->
-    <string name="my_profile">My Profile</string>
-    <string name="edit_profile_title">Edit Profile</string>
     <string name="logout_button">Logout</string>
     <string name="create_account">Create Account</string>
     <string name="name_label">Name :</string>
